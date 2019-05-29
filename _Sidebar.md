@@ -2,6 +2,7 @@
   <img src="https://github.com/DeloitteDigitalUK/frontend-resources/blob/master/dd-fed.png" alt="Deloitte Digital Frontend Logo" width="100"/>
 </p>
 
+- [Home](./home)
 - [Recommended Websites](./Recommended-Websites)
 - [Podcasts](./Podcasts)
 - [Tooling](./Tooling)
@@ -19,3 +20,5 @@
   - [React](./React)
   - [Angular](./Angular)
   - [Vue](./Vue)
+- [Best Practices](./Best-Practices)
+- [FAQs](./FAQs)
