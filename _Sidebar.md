@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://github.com/DeloitteDigitalUK/frontend-resources/blob/master/dd-fed.png" alt="Deloitte Digital Frontend Logo" width="100"/>
+</p>
+
 - [Recommended Websites](./Recommended-Websites)
 - [Podcasts](./Podcasts)
 - [Tooling](./Tooling)
@@ -15,7 +19,3 @@
   - [React](./React)
   - [Angular](./Angular)
   - [Vue](./Vue)
-
-
-<img src="https://github.com/DeloitteDigitalUK/frontend-resources/blob/master/dd-fed.png" alt="Deloitte Digital Frontend Logo"/>
-
