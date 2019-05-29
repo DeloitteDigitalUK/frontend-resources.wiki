@@ -10,7 +10,7 @@
 - [Accessibility](./Accessibility)
 - [Design](./Design)
 - [Design Systems](./Design-Systems)
-- [Frameworks](./Frameworks)
+- Frameworks
   - [React](./React)
   - [Angular](./Angular)
   - [Vue](./Vue)
