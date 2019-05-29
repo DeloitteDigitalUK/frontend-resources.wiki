@@ -6,3 +6,6 @@ Here are some examples:
 - IBMs - https://www.carbondesignsystem.com/
 - Google - https://material.io/design/
 - Marvel - https://marvelapp.com/styleguide
+
+Books:
+[Design system book](https://www.smashingmagazine.com/design-systems-book/) by Smashing Magazine
