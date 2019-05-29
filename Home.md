@@ -1,18 +1,2 @@
-## Contents
-- [Recommended Websites](#Recommended-Websites)
-- [Podcasts](#Podcasts)
-- [Tooling](#Tooling)
-- [Fundamentals](#Fundamentals)
-  - [Overall](#Overall)
-  - [HTML](#HTML)
-  - [CSS](#CSS)
-  - [JavaScript](#JavaScript)
-- [Pathways](#Pathways)
-- [Accessibility](#Accessibility)
-- [Design](#Design)
-- [Design Systems](#Design-Systems)
-- [Frameworks](#Frameworks)
-  - [React](#React)
-  - [Angular](#Angular)
-  - [Vue](#Vue)
-  - [Others](#Others)
+Welcome to the frontend wiki!
+
