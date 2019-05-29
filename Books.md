@@ -1,4 +1,4 @@
-Please get in touch in the DD community before buying books as we have many in our library.
+Please check the DD library before purchasing books as we may have copies
 
 - [HTML & CSS](http://www.htmlandcssbook.com/)
 - [HTML5: The Missing Manual, 2nd Edition](http://shop.oreilly.com/product/0636920029243.do)
