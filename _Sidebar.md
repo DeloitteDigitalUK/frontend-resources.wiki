@@ -11,7 +11,7 @@
 - [Design Systems](./Design-Systems)
 - [Tooling](./Tooling)
 - [Pathways](./Pathways)
-- [Fundamentals](./Fundamentals)
+- Fundamentals
   - [Overall](./Overall)
   - [HTML](./HTML)
   - [CSS](./CSS)
