@@ -1,4 +1,4 @@
-<img src="https://github.com/DeloitteDigitalUK/frontend-resources/blob/master/dd-fed.png" alt="Deloitte Digital Frontend Logo" width="150"/>
+<img src="https://github.com/DeloitteDigitalUK/frontend-resources/blob/master/dd-fed.png" alt="Deloitte Digital Frontend Logo"/>
 
 
 - [Recommended Websites](./Recommended-Websites)
