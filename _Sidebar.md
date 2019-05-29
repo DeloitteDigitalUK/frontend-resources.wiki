@@ -3,8 +3,9 @@
 </p>
 
 - [Home](./home)
-- [Recommended Websites](./Recommended-Websites)
-- [Podcasts](./Podcasts)
+- Learning Channels
+  - [Podcasts](./Podcasts)
+  - [Recommended Websites](./Recommended-Websites)
 - [Accessibility](./Accessibility)
 - [Design](./Design)
 - [Design Systems](./Design-Systems)
