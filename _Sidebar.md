@@ -1,5 +1,5 @@
 - [Recommended Websites](#Recommended-Websites)
-- [Podcasts](/podcasts)
+- [Podcasts](./podcasts)
 - [Tooling](#Tooling)
 - [Fundamentals](#Fundamentals)
   - [Overall](#Overall)
