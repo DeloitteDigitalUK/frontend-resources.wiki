@@ -11,6 +11,7 @@
 - [Design](./Design)
 - [Design Systems](./Design-Systems)
 - Frameworks
+  - [TypeScript](./TypeScript]
   - [React](./React)
   - [Angular](./Angular)
   - [Vue](./Vue)
