@@ -12,6 +12,7 @@
   - [HTML](./HTML)
   - [CSS](./CSS)
   - [JavaScript](./JavaScript)
+      - [TypeScript](./TypeScript)
 - [Accessibility](./Accessibility)
 - [Design](./Design)
 - [Design Systems](./Design-Systems)
