@@ -8,4 +8,4 @@ Here are some examples:
 - Marvel - https://marvelapp.com/styleguide
 
 Books:
-[Design system book](https://www.smashingmagazine.com/design-systems-book/) by Smashing Magazine
+- [Design system book](https://www.smashingmagazine.com/design-systems-book/) by Smashing Magazine
