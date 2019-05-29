@@ -7,12 +7,14 @@ Checklist to help with accessibility:
 - Use ARIA Tags
 - The Title Tag
 - Closed Captions for Media
+- [Contrast](https://marijohannessen.github.io/color-contrast-checker/) 
 
 ## Accessibility Tools
 
 A few online tools to help measure your sites accessibility:
 - [Storybook Accessibility](https://www.npmjs.com/package/@storybook/addon-a11y) - If you use Storybook ([Great library for building components](https://github.com/storybooks/storybook)) you should take a look at this.
 - [WAVE](http://wave.webaim.org/)
+- [Contrast Checker](https://marijohannessen.github.io/color-contrast-checker/) 
 - [Accessibility Developer Tools](https://chrome.google.com/webstore/detail/accessibility-developer-t/fpkknkljclfencbdbgkenhalefipecmb?hl=en)
 - [Contrast-Finder](http://contrast-finder.tanaguru.com/)
 - [ColorTester](http://alfasado.net/apps/colortester.html)
