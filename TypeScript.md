@@ -1,3 +1,5 @@
+TypeScript is a superset of JavaScript that compiles to clean JavaScript output - https://www.typescriptlang.org/
+
 #### Beginner:
 - https://www.typescriptlang.org/docs/handbook/declaration-files/introduction.html - Typescript official documentation
 - https://medium.freecodecamp.org/learn-typescript-in-5-minutes-13eda868daeb
