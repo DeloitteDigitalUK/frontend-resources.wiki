@@ -7,3 +7,4 @@ Please check the DD library before purchasing books as we may have copies
 - [JavaScript Patterns](http://shop.oreilly.com/product/9780596806767.do)
 - [Secrets of the JavaScript Ninja](https://www.manning.com/books/secrets-of-the-javascript-ninja)
 - [JavaScript & jQuery](http://www.javascriptbook.com/)
+- [Design system book](https://www.smashingmagazine.com/design-systems-book/) by Smashing Magazine
