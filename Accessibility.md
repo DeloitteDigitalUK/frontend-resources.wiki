@@ -27,3 +27,6 @@ A few online tools to help measure your sites accessibility:
 - Designing for Accessibility And Inclusion - https://www.smashingmagazine.com/2018/04/designing-accessibility-inclusion/
 - https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA - On using ARIA attributes to make the web more accessible to people with disabilities
 - [Web Accessibility Guidelines - Fullstack Academy [Youtube]](https://www.youtube.com/watch?v=H37zF98Er1M)
+
+## Articles
+- Designing for accessibility by using Apple VoiceOver - https://link.medium.com/wLimsqaLRW
