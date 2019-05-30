@@ -1,4 +1,4 @@
-## How to build accessible
+### How to build accessible
 
 Checklist to help with accessibility:
 - Alt tags
@@ -9,7 +9,7 @@ Checklist to help with accessibility:
 - Closed Captions for Media
 - [Contrast awareness](https://marijohannessen.github.io/color-contrast-checker/) 
 
-## Accessibility Tools
+### Accessibility Tools
 
 A few online tools to help measure your sites accessibility:
 - [Storybook Accessibility](https://www.npmjs.com/package/@storybook/addon-a11y) - If you use Storybook ([Great library for building components](https://github.com/storybooks/storybook)) you should take a look at this.
@@ -19,19 +19,19 @@ A few online tools to help measure your sites accessibility:
 - [Contrast-Finder](http://contrast-finder.tanaguru.com/)
 - [ColorTester](http://alfasado.net/apps/colortester.html)
 
-## Useful links
+### Useful links
 - [Gov UK Accessibility](https://www.gov.uk/help/accessibility)
 - [Gov UK Accessibility Blog](https://accessibility.blog.gov.uk/)
 - [Gov UK Persona Profiles](https://accessibility.blog.gov.uk/2019/02/11/using-persona-profiles-to-test-accessibility/)
 
-## Standards
+### Standards
 - Using ARIA attributes - https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA 
 - Not a quick read but lots of detail - https://www.w3.org/TR/WCAG20/
 
 
-## Articles
+### Articles
 - Designing for Accessibility And Inclusion - https://www.smashingmagazine.com/2018/04/designing-accessibility-inclusion/
 - Designing for accessibility by using Apple VoiceOver - https://link.medium.com/wLimsqaLRW
 
-## Videos
+### Videos
 - [Web Accessibility Guidelines - Fullstack Academy [Youtube]](https://www.youtube.com/watch?v=H37zF98Er1M)
