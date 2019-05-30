@@ -1,6 +1,6 @@
 ### How to build accessible
 
-Things to bare in mind when developing features:
+Checklist to help with accessibility:
 - Alt tags
 - HTML Semantics
 - Navigate with keyboard
@@ -16,10 +16,14 @@ Things to bare in mind when developing features:
 - Not a quick read but lots of detail - https://www.w3.org/TR/WCAG20/
 
 ### Articles
+- Why do we need WCAG Level AAA? - https://www.wuhcag.com/wcag-level-aaa/
 - Designing for Accessibility And Inclusion - https://www.smashingmagazine.com/2018/04/designing-accessibility-inclusion/
 - Accessibility after Brexit - https://www.24a11y.com/2018/accessibility-law-in-uk-after-brexit/
 - Accessibility, a powerful design tool - https://slack.design/accessibility-a-powerful-design-tool-22f5e6d46278
 - Designing for accessibility by using Apple VoiceOver - https://link.medium.com/wLimsqaLRW
+
+### Examples
+- List here: https://www.wuhcag.com/wcag-level-aaa-websites/
 
 ### Useful links
 - [Gov UK Accessibility](https://www.gov.uk/help/accessibility)
