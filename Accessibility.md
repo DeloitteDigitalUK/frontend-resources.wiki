@@ -7,7 +7,7 @@ Checklist to help with accessibility:
 - Use ARIA Tags
 - The Title Tag
 - Closed Captions for Media
-- [Contrast](https://marijohannessen.github.io/color-contrast-checker/) 
+- [Contrast awareness](https://marijohannessen.github.io/color-contrast-checker/) 
 
 ## Accessibility Tools
 
