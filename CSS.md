@@ -5,4 +5,4 @@ Courses:
 - [HTML+CSS Complete Introduction](https://learn.shayhowe.com/html-css/) ~? hours - 🆓
 
 Articles:
-
+- https://css-tricks.com/simple-boring/
