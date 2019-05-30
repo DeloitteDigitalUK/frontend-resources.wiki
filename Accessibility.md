@@ -9,6 +9,30 @@ Checklist to help with accessibility:
 - Closed Captions for Media
 - [Contrast awareness](https://marijohannessen.github.io/color-contrast-checker/) 
 
+
+### Standards
+- The difference between AA and AAA - https://digitalaccessibilitycentre.org/index.php/blog/20-diary/187-the-icing-on-the-cake-the-difference-between-aa-and-aaa-compliance
+- Using ARIA attributes - https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA 
+- Not a quick read but lots of detail - https://www.w3.org/TR/WCAG20/
+
+### Articles
+- Designing for Accessibility And Inclusion - https://www.smashingmagazine.com/2018/04/designing-accessibility-inclusion/
+- Accessibility after Brexit - https://www.24a11y.com/2018/accessibility-law-in-uk-after-brexit/
+- Accessibility, a powerful design tool - https://slack.design/accessibility-a-powerful-design-tool-22f5e6d46278
+- Designing for accessibility by using Apple VoiceOver - https://link.medium.com/wLimsqaLRW
+
+### Useful links
+- [Gov UK Accessibility](https://www.gov.uk/help/accessibility)
+- [Gov UK Accessibility Blog](https://accessibility.blog.gov.uk/)
+- [Gov UK Persona Profiles](https://accessibility.blog.gov.uk/2019/02/11/using-persona-profiles-to-test-accessibility/)
+
+### Videos
+- Empathy Reifies Disability Stigmas- https://vimeo.com/319388683
+- [Web Accessibility Guidelines - Fullstack Academy [Youtube]](https://www.youtube.com/watch?v=H37zF98Er1M)
+
+### Podcasts
+- Accessibility for designers - https://uxpodcast.com/196-accessibility-for-designers/
+
 ### Accessibility Tools
 
 A few online tools to help measure your sites accessibility:
@@ -18,20 +42,3 @@ A few online tools to help measure your sites accessibility:
 - [Accessibility Developer Tools](https://chrome.google.com/webstore/detail/accessibility-developer-t/fpkknkljclfencbdbgkenhalefipecmb?hl=en)
 - [Contrast-Finder](http://contrast-finder.tanaguru.com/)
 - [ColorTester](http://alfasado.net/apps/colortester.html)
-
-### Useful links
-- [Gov UK Accessibility](https://www.gov.uk/help/accessibility)
-- [Gov UK Accessibility Blog](https://accessibility.blog.gov.uk/)
-- [Gov UK Persona Profiles](https://accessibility.blog.gov.uk/2019/02/11/using-persona-profiles-to-test-accessibility/)
-
-### Standards
-- Using ARIA attributes - https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA 
-- Not a quick read but lots of detail - https://www.w3.org/TR/WCAG20/
-
-
-### Articles
-- Designing for Accessibility And Inclusion - https://www.smashingmagazine.com/2018/04/designing-accessibility-inclusion/
-- Designing for accessibility by using Apple VoiceOver - https://link.medium.com/wLimsqaLRW
-
-### Videos
-- [Web Accessibility Guidelines - Fullstack Academy [Youtube]](https://www.youtube.com/watch?v=H37zF98Er1M)
