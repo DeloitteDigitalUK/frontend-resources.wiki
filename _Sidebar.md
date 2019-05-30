@@ -23,4 +23,5 @@
   - [Angular](./Angular)
   - [Vue](./Vue)
 - [Best Practices](./Best-Practices)
+- [Ways of working](./Ways-of-working)
 - [FAQs](./FAQs)
