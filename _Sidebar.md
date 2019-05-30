@@ -4,7 +4,7 @@
 
 - [Home](./home)
 - Learning Channels
-  - [Books](./Books 📚)
+  - [Books](./Books)
   - [Podcasts](./Podcasts)
   - [Recommended Websites](./Recommended-Websites)
 - [Accessibility](./Accessibility)
