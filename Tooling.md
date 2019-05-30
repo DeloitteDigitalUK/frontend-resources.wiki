@@ -1,5 +1,14 @@
-| **Title** | **Type** | **Length** | **Topic** | **Source** | **Author** | **Release Date** | **Paid?**
-| --------------- | -------- | ---------- | --------- | ---------- | ---------- | ---------------- | ------- |
-[Git in 5 minutes](https://classic.scottr.org/presentations/git-in-5-minutes/) | Article |  00:05:00 | Version Control | - | Scott Paul Robertson | Maintained | No
-[Learn Git](https://www.codecademy.com/learn/learn-git) | Video |  --:--:-- | Version Control | Codecademy | Codecademy | Maintained | No
-[Git Fundamentals](https://www.pluralsight.com/courses/git-fundamentals) | Video |  01:51:00 | Version Control | Pluralsight | James Kovacs | 22/05/2010 | Yes
+### Git
+[Git in 5 minutes](https://classic.scottr.org/presentations/git-in-5-minutes/)  ~5 mins - 🆓
+[Learn Git](https://www.codecademy.com/learn/learn-git) ~? - 🆓
+[Git Fundamentals](https://www.pluralsight.com/courses/git-fundamentals) ~2 hours - 💰
+
+### Text Editors
+- VSCode - https://code.visualstudio.com/ - 🆓 & Opensource
+- Sublime - https://www.sublimetext.com/ - 🆓 & 💰 version
+- WebStorm - https://www.jetbrains.com/webstorm/ - 💰 version
+  - Extremly featureful and powerful
+
+### Others
+- Chrome dev tools - https://developers.google.com/web/tools/chrome-devtools/
+- Firefox dev tools - https://developer.mozilla.org/en-US/docs/Tools
