@@ -1,2 +1,3 @@
 - Atomic Design - http://atomicdesign.bradfrost.com/chapter-2/
 - Component driven design - https://medium.com/the-s-curve/why-component-driven-design-drives-great-software-products-7cace364e815
+- https://www.smashingmagazine.com/2018/03/using-ethics-in-web-design/
