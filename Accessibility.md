@@ -1,6 +1,6 @@
 ### How to build accessible
 
-Checklist to help with accessibility:
+Things to bare in mind when developing features:
 - Alt tags
 - HTML Semantics
 - Navigate with keyboard
