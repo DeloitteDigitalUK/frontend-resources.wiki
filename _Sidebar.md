@@ -7,6 +7,7 @@
   - [Books](./Books)
   - [Podcasts](./Podcasts)
   - [Recommended Websites](./Recommended-Websites)
+  - [Social Media](.Social-Media)
 - [Accessibility](./Accessibility)
 - [Design](./Design)
 - [Design Systems](./Design-Systems)
