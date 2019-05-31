@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://github.com/DeloitteDigitalUK/frontend-resources/blob/master/dd-fed.png" alt="Deloitte Digital Frontend Logo" width="100"/>
+</p>
+
 - [Home](./home)
 - Learning Channels
   - [Books](./Books)
@@ -16,6 +20,7 @@
       - [TypeScript](./TypeScript)
 - [Frameworks](./Frameworks)
   - [React](./React)
+  - [React Native](./React-Native)
   - [Angular](./Angular)
   - [Vue](./Vue)
 - [Best Practices](./Best-Practices)
