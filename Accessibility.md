@@ -1,4 +1,4 @@
-### How to build accessible
+### How we build accessible
 
 Checklist to help with accessibility:
 - Alt tags
