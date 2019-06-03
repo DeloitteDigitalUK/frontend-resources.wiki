@@ -4,6 +4,7 @@
 - https://www.lynda.com/
 
 ### Free:
+- https://www.w3schools.com/
 - https://www.codecademy.com/
 - https://wesbos.com/
 - https://codecourse.com/
