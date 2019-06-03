@@ -1,13 +1,13 @@
 ### How we build accessible
 
-Checklist to help with accessibility:
+Things to consider when building features:
 - Alt tags
-- HTML Semantics
-- Navigate with keyboard
 - Use ARIA Tags
-- The Title Tag
+- Title Tag
+- Is your HTML [semantically](https://developer.mozilla.org/en-US/docs/Glossary/Semantics) correct? 
+- Navigate with keyboard
 - Closed Captions for Media
-- [Contrast awareness](https://marijohannessen.github.io/color-contrast-checker/) 
+- [Contrast](https://marijohannessen.github.io/color-contrast-checker/) awareness
 
 
 ### Standards
