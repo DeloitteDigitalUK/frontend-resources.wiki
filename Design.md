@@ -11,3 +11,7 @@
 
 ### Books:
 - Atomic Design - http://atomicdesign.bradfrost.com/chapter-2/
+
+### Podcasts:
+- https://uxpodcast.com/125-don-norman-part-1/
+- https://uxpodcast.com/126-design-doing-with-don-norman-part-2/
