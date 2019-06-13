@@ -12,3 +12,8 @@ Videos:
 Articles:
 - State Management with React Hooks and Context API  - https://medium.com/simply/state-management-with-react-hooks-and-context-api-at-10-lines-of-code-baf6be8302c?utm_source=share&utm_medium=ios_app
 - Modern JavaScript Explained For Dinosaurs - https://medium.com/the-node-js-collection/modern-javascript-explained-for-dinosaurs-f695e9747b70
+
+Useful libraries:
+- React Spring, physics based animations - https://www.react-spring.io/
+- React waypoint - https://github.com/civiccc/react-waypoint
+
