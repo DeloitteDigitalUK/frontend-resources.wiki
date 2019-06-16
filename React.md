@@ -4,6 +4,7 @@ A JavaScript library for building user interfaces, written by Facebook. Emphasis
 - https://reactjs.org/tutorial/tutorial.html - Write your first React app, a Tic Tac Toe game
 - https://www.codecademy.com/learn/react-101
 - https://www.udemy.com/course-dashboard-redirect/?course_id=1362070
+- https://www.udemy.com/react-redux/
 - https://glitch.com/culture/you-got-this-zine-2/
 
 ### Videos:
