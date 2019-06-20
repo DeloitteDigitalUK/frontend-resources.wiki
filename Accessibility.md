@@ -24,7 +24,8 @@ Things to consider when building features:
 - The difference between AA and AAA - https://digitalaccessibilitycentre.org/index.php/blog/20-diary/187-the-icing-on-the-cake-the-difference-between-aa-and-aaa-compliance
 - Using ARIA attributes - https://developer.mozilla.org/en-US/docs/Web/Accessibility/ARIA 
 - Not a quick read but lots of detail - https://www.w3.org/TR/WCAG20/
-
+### Best Practice
+- Focus Styling: https://hackernoon.com/removing-that-ugly-focus-ring-and-keeping-it-too-6c8727fefcd2\ https://developer.mozilla.org/en-US/docs/Web/CSS/:focus-visible#Browser_compatibility
 ### Articles
 - Why do we need WCAG Level AAA? - https://www.wuhcag.com/wcag-level-aaa/
 - Designing for Accessibility And Inclusion - https://www.smashingmagazine.com/2018/04/designing-accessibility-inclusion/
