@@ -10,6 +10,7 @@
     - [Video](./Video)
     - [YouTube](./YouTube)
     - [Websites](./Websites)
+    - [Feeds and Newsletters](./Feeds-and-Newsletters)
   - [Feeds](./Feeds)
   - [Social Media](./Social-Media)
 - [Accessibility](./Accessibility)
