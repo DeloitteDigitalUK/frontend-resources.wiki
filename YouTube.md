@@ -3,5 +3,6 @@
 * [Dev Tips](https://www.youtube.com/channel/UCyIe-61Y8C4_o-zZCtO4ETQ)
 * [Academind](https://www.youtube.com/channel/UCSJbGtTlrDami-tDGPUV9-w)
 * [The Coding Train](https://www.youtube.com/user/shiffman)
+* [Wes Bos](https://www.youtube.com/user/wesbos/featured)
 * [Traversy Media](https://www.youtube.com/user/TechGuyWeb/videos?app=desktop)
 * [Learn Code](https://www.youtube.com/learncodeacademy/)
