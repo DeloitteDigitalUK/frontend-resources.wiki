@@ -4,9 +4,9 @@
   - [Books](./Books)
   - [Podcasts](./Podcasts)
   - Online
-    -[Video](./Video)
-    -[YouTube](./YouTube)
-    -[Websites](./Websites)
+    - [Video](./Video)
+    - [YouTube](./YouTube)
+    - [Websites](./Websites)
   - [Feeds](./Feeds)
   - [Social Media](./Social-Media)
 - [Accessibility](./Accessibility)
