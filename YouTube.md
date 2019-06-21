@@ -1,0 +1,7 @@
+* [Level Up Tutorials](https://www.youtube.com/user/LevelUpTuts)
+* [Fun Fun Function](https://www.youtube.com/channel/UCO1cgjhGzsSYb1rsB4bFe4Q)
+* [Dev Tips](https://www.youtube.com/channel/UCyIe-61Y8C4_o-zZCtO4ETQ)
+* [Academind](https://www.youtube.com/channel/UCSJbGtTlrDami-tDGPUV9-w)
+* [The Coding Train](https://www.youtube.com/user/shiffman)
+* [Traversy Media](https://www.youtube.com/user/TechGuyWeb/videos?app=desktop)
+* [Learn Code](https://www.youtube.com/learncodeacademy/)
