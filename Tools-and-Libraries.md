@@ -16,7 +16,7 @@ Parse, validate, manipulate, and display dates and times in JavaScript.
 
 ***
 
-[Numberal.js](http://numeraljs.com/)
+[Numeral.js](http://numeraljs.com/)
 
 A javascript library for formatting and manipulating numbers.
 
