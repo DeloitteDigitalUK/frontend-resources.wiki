@@ -27,6 +27,7 @@
   - [React Native](./React-Native)
   - [Angular](./Angular)
   - [Vue](./Vue)
+- [Tools and Libraries][./Tools-and-Libraries]
 - [Best Practices](./Best-Practices)
 - [Ways of working](./Ways-of-working)
 - [FAQs](./FAQs)
