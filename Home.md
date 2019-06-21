@@ -7,7 +7,6 @@
     - [Video](./Video)
     - [YouTube](./YouTube)
     - [Websites](./Websites)
-  - [Feeds](./Feeds)
   - [Social Media](./Social-Media)
 - [Accessibility](./Accessibility)
 - [Design](./Design)
