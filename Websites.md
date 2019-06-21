@@ -10,6 +10,16 @@ Codecademy is an online interactive platform that offers free coding classes in 
 
 ***
 
+[Stack Overflow](https://stackoverflow.com/)
+Stack Overflow is a question and answer site for professional and enthusiast programmers.
+
+***
+
+[Frontend Weekly on Medium](https://medium.com/front-end-weekly)
+A curation of all things interesting and related to JavaScript and Front End Development
+
+***
+
 [Level Up Tutorials | Web Development & Design Tutorials](https://www.leveluptutorials.com/)
 
 Thousands of free & premium web development video tutorials.
