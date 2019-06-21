@@ -3,15 +3,14 @@
 </p>
 
 - [Home](./home)
-- Learning Channels
+- Learning and Development
   - [Books](./Books)
   - [Podcasts](./Podcasts)
-  - Online
-    - [Video](./Video)
-    - [YouTube](./YouTube)
-    - [Websites](./Websites)
-    - [Feeds and Newsletters](./Feeds-and-Newsletters)
-    - [Twitter](./Twitter)
+  - [Video](./Video)
+  - [YouTube](./YouTube)
+  - [Websites](./Websites)
+  - [Feeds and Newsletters](./Feeds-and-Newsletters)
+  - [Twitter](./Twitter)
 - [Accessibility](./Accessibility)
 - [Design](./Design)
 - [Design Systems](./Design-Systems)
