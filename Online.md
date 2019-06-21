@@ -1,8 +1,3 @@
-### Paid:
-- https://egghead.io/
-- https://www.udemy.com
-- https://www.lynda.com/
-
 ### Free:
 - https://www.w3schools.com/
 - https://www.codecademy.com/
