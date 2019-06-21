@@ -3,7 +3,7 @@
 - Learning Channels
   - [Books](./Books)
   - [Podcasts](./Podcasts)
-  - [Recommended Websites](./Recommended-Websites)
+  - [Online](./Online)
   - [Feeds](./Feeds)
   - [Social Media](./Social-Media)
 - [Accessibility](./Accessibility)
