@@ -7,4 +7,4 @@ Before purchasing any new books check the DD library, we may already have copies
 - [JavaScript Patterns](http://shop.oreilly.com/product/9780596806767.do) By Stoyan Stefanov
 - [Secrets of the JavaScript Ninja](https://www.manning.com/books/secrets-of-the-javascript-ninja) by John Resig and Bear Bibeault
 - [JavaScript & jQuery](http://www.javascriptbook.com/) by Jon Duckett
-- [Design system book](https://www.smashingmagazine.com/design-systems-book/) by by Alla Kholmatova
+- [Design system book](https://www.smashingmagazine.com/design-systems-book/) by Alla Kholmatova
