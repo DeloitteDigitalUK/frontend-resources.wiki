@@ -25,3 +25,9 @@ A javascript library for formatting and manipulating numbers.
 [Ramda](https://ramdajs.com/)
 
 A practical functional library for JavaScript programmers.
+
+***
+
+[ESlint](https://eslint.org/)
+
+The pluggable linting utility for JavaScript, JSX and TypeScript.
