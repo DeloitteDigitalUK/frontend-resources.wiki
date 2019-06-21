@@ -1,4 +1,4 @@
-Please check the DD library before purchasing books as we may have copies
+Before purchasing any new books check the DD library, we may already have copies.
 
 - [HTML and CSS](http://www.htmlandcssbook.com/) by Jon Duckett
 - [HTML5: The Missing Manualm 2nd Edition](http://shop.oreilly.com/product/0636920029243.do) by Matthew MacDonald
