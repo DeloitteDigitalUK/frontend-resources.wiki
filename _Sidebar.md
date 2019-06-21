@@ -7,7 +7,6 @@
   - [Books](./Books)
   - [Podcasts](./Podcasts)
   - [Recommended Websites](./Recommended-Websites)
-    - [Online Tutorials](./Online-Tutorials)
   - [Feeds](./Feeds)
   - [Social Media](./Social-Media)
 - [Accessibility](./Accessibility)
