@@ -22,6 +22,6 @@ A free, once–weekly email roundup of JavaScript news and articles.
 
 ***
 
-[Web Development Reading List])(https://wdrl.info/)
+[Web Development Reading List](https://wdrl.info/)
 
 A handcrafted, carefully created weekly update resource for web developers by Anselm Hannemann, founder of Colloq.
