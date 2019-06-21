@@ -11,7 +11,7 @@
     - [YouTube](./YouTube)
     - [Websites](./Websites)
     - [Feeds and Newsletters](./Feeds-and-Newsletters)
-  - [Social Media](./Social-Media)
+    - [Twitter](./Twitter)
 - [Accessibility](./Accessibility)
 - [Design](./Design)
 - [Design Systems](./Design-Systems)
