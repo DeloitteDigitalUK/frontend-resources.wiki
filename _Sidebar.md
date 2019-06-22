@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/DeloitteDigitalUK/frontend-resources/blob/master/dd-fed.png" alt="Deloitte Digital Frontend Logo" width="100"/>
+  <img src="https://github.com/DeloitteDigitalUK/frontend-resources/blob/master/dd-fed.png" alt="Deloitte Digital Frontend Logo" width="50"/>
 </p>
 
 - [Home](./home)
