@@ -7,3 +7,5 @@
 - [Mark Dalgleish](https://twitter.com/markdalgleish)
 - [Sean Larkin](https://twitter.com/TheLarkInn)
 - [Paul Irish](https://twitter.com/paul_irish)
+- [Jen Simmons](https://twitter.com/jensimmons)
+- [Sarah Drasner](https://twitter.com/sarah_edo)
