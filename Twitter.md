@@ -4,6 +4,7 @@
 - [Rachel Andrew](https://twitter.com/rachelandrew)
 - [Kent C. Dodds](https://twitter.com/kentcdodds)
 - [mpj](https://twitter.com/mpjme)
+- [April Wensel](https://twitter.com/aprilwensel)
 - [Sara Soueidan](https://twitter.com/sarasoueidan)
 - [Umar Hansa](https://twitter.com/umaar)
 - [Mark Dalgleish](https://twitter.com/markdalgleish)
