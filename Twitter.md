@@ -12,3 +12,4 @@
 - [Paul Irish](https://twitter.com/paul_irish)
 - [Jen Simmons](https://twitter.com/jensimmons)
 - [Sarah Drasner](https://twitter.com/sarah_edo)
+- [Ire Aderinokun](https://twitter.com/ireaderinokun)
