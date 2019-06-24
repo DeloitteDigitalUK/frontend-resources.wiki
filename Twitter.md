@@ -1,5 +1,6 @@
 - [Dan Abramov](https://twitter.com/dan_abramov)
 - [Eric Elliot](https://twitter.com/_ericelliott)
+- [Sophie Alpert](https://twitter.com/sophiebits)
 - [Rachel Andrew](https://twitter.com/rachelandrew)
 - [Kent C. Dodds](https://twitter.com/kentcdodds)
 - [mpj](https://twitter.com/mpjme)
