@@ -25,3 +25,9 @@ A free, once–weekly email roundup of JavaScript news and articles.
 [Web Development Reading List](https://wdrl.info/)
 
 A handcrafted, carefully created weekly update resource for web developers by Anselm Hannemann, founder of Colloq.
+
+***
+
+[TypeScript Weekly](https://www.typescript-weekly.com/)
+
+The best TypeScript links every week, right in your inbox.
