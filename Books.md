@@ -8,3 +8,4 @@ Before purchasing any new books check the DD library, we may already have copies
 - [Secrets of the JavaScript Ninja](https://www.manning.com/books/secrets-of-the-javascript-ninja) by John Resig and Bear Bibeault
 - [JavaScript & jQuery](http://www.javascriptbook.com/) by Jon Duckett
 - [Design system book](https://www.smashingmagazine.com/design-systems-book/) by Alla Kholmatova
+- [Functional-light Javascript](https://github.com/getify/Functional-Light-JS) by Kyle Simpson
