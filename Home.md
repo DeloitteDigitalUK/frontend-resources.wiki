@@ -30,6 +30,7 @@ Want to start programming without the hassle of setting up a development environ
   - [Angular](./Angular)
   - [Vue](./Vue)
 - [Tools and Libraries](./Tools-and-Libraries)
+- [Testing](./Testing)
 - [Best Practices](./Best-Practices)
 - [Ways of working](./Ways-of-working)
 - [FAQs](./FAQs)
