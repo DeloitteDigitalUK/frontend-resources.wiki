@@ -11,3 +11,6 @@ Articles:
 
 Websites:
 
+Books:
+  - [Functional-Light-JS](https://github.com/getify/Functional-Light-JS)
+
