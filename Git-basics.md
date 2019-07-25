@@ -40,6 +40,8 @@ https://git-scm.com/book/en/v2/Getting-Started-Git-Basics#Snapshots,-Not- Differ
 
 ### What is a commit?
 
+![](https://git-scm.com/figures/18333fig0301-tn.png)
+
 * Everything in Git is check-summed
 * This means it’s impossible to change the contents of any file or directory without Git knowing about
 * The mechanism that Git uses for this checksumming is called a SHA-1 hash. This is a 40-character - 24b9da6552252987aa493b52f8696cd6d3b00373
@@ -48,6 +50,8 @@ https://git-scm.com/book/en/v2/Getting-Started-Git-Basics#Snapshots,-Not- Differ
 * Its parent or parents: zero parents for the initial commit, one parent for a normal commit, and multiple parents for a commit that results from a merge of two or more branches.
 
 ### What is a branch?
+
+![](https://git-scm.com/figures/18333fig0302-tn.png)
 
 * A branch in Git is simply a lightweight movable pointer to one of these commits (source: https://git-scm.com/book/en/v2/Getting-Started-Git-Basics)
 
