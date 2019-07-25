@@ -30,4 +30,5 @@
 - [Tools and Libraries](./Tools-and-Libraries)
 - [Best Practices](./Best-Practices)
 - [Ways of working](./Ways-of-working)
+  - [Git basics](./Git-basics)
 - [FAQs](./FAQs)
