@@ -10,3 +10,5 @@
 **Source control**
 
 * [Git basics](./Git-basics)
+* [Introduction to git commit amending and interactive rebasing](https://thoughtbot.com/blog/git-interactive-rebase-squash-amend-rewriting-history)
+* [More on git rebase](https://nathanleclaire.com/blog/2014/09/14/dont-be-scared-of-git-rebase/)
