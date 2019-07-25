@@ -17,8 +17,12 @@ https://git-scm.com/book/en/v2/Getting-Started-Git-Basics#Snapshots,-Not- Differ
 
 ### How git stores files - snap shots not differences
 
+![](https://git-scm.com/figures/18333fig0104-tn.png)
+
 * Major difference between Git and any other VCS is the way Git thinks about its data 
 * List of file-based changes. These systems (CVS, Subversion, Perforce, Bazaar, and so on) think of the information they keep as a set of files and the changes made to each file over time.
+
+![](https://git-scm.com/figures/18333fig0105-tn.png)
 
 * Git thinks of its data more like a set of snapshots of a miniature filesystem.
 * Every time you commit, or save the state of your project in Git, it basically takes a picture of what all your files look like at that moment and stores a reference to that snapshot.
@@ -26,6 +30,8 @@ https://git-scm.com/book/en/v2/Getting-Started-Git-Basics#Snapshots,-Not- Differ
 * Git thinks about its data more like a stream of snapshots.
 
 ### Three Stages
+
+![](https://git-scm.com/figures/18333fig0106-tn.png)
 
 * You modify files in your working directory.
 * You stage the files, adding snapshots of them to your staging area.
