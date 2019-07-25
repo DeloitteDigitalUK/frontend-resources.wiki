@@ -6,3 +6,7 @@
 **Code Review**
 
 * 'How to Do Code Reviews Like a Human' [Part 1](https://mtlynch.io/human-code-reviews-1/), [Part 2](https://mtlynch.io/human-code-reviews-2/) by Michael Lynch
+
+**Source control**
+
+* [Git basics](./Git-basics)
